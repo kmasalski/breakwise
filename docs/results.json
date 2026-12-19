@@ -1,0 +1,2183 @@
+{
+  "chromium": "148.0.7778.96",
+  "documents": {
+    "invoice": {
+      "title": "Invoice, 25 line items",
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.022005452165279743,
+        "largestHole": 0.029558075671219406,
+        "loneLines": 0,
+        "strandedHeadings": 1,
+        "hyphenatedLines": 0,
+        "looseLines": 34,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.17819817067965302,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 35,
+        "softHyphensInText": 0
+      },
+      "ms": 455,
+      "applied": true,
+      "density": 1,
+      "reason": null,
+      "hyphens": {
+        "kept": 0,
+        "dropped": 0
+      },
+      "toc": null,
+      "running": null
+    },
+    "report": {
+      "title": "Quarterly report with tables and charts",
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.9756640316329908,
+        "largestHole": 0.20074914537830027,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 5,
+        "looseLines": 32,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.9756640316329908,
+        "largestHole": 0.20074914537830027,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 5,
+        "looseLines": 32,
+        "softHyphensInText": 0
+      },
+      "ms": 505,
+      "applied": false,
+      "density": 1,
+      "reason": "no-gain",
+      "hyphens": {
+        "kept": 0,
+        "dropped": 0
+      },
+      "toc": null,
+      "running": null
+    },
+    "contract": {
+      "title": "Services agreement with a signature block",
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.10617505618373593,
+        "largestHole": 0.08940020613212257,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 9,
+        "looseLines": 2,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.9348331669943568,
+        "largestHole": 0.004172661765747872,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 9,
+        "looseLines": 2,
+        "softHyphensInText": 0
+      },
+      "ms": 352,
+      "applied": true,
+      "density": 0.85,
+      "reason": null,
+      "hyphens": {
+        "kept": 0,
+        "dropped": 0
+      },
+      "toc": null,
+      "running": null
+    },
+    "article-pl": {
+      "title": "Article in Polish, justified, A5",
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.8721068905932111,
+        "largestHole": 0.007098549865229204,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 17,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.8437723642809933,
+        "largestHole": 0.007098549865229204,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 12,
+        "looseLines": 2,
+        "softHyphensInText": 0
+      },
+      "ms": 437,
+      "applied": false,
+      "density": 1,
+      "reason": "no-gain",
+      "hyphens": {
+        "kept": 12,
+        "dropped": 334
+      },
+      "toc": null,
+      "running": null
+    },
+    "article-de": {
+      "title": "Article in German, justified, A5",
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.96009305124694,
+        "largestHole": 0.024994040167682235,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 12,
+        "looseLines": 4,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.96009305124694,
+        "largestHole": 0.024994040167682235,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 12,
+        "looseLines": 4,
+        "softHyphensInText": 0
+      },
+      "ms": 270,
+      "applied": false,
+      "density": 1,
+      "reason": "no-gain",
+      "hyphens": {
+        "kept": 0,
+        "dropped": 0
+      },
+      "toc": null,
+      "running": null
+    },
+    "article-en": {
+      "title": "Article in English, justified, A5",
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.7259603864565093,
+        "largestHole": 0.007098549865229204,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 11,
+        "looseLines": 0,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.7259603864565093,
+        "largestHole": 0.007098549865229204,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 11,
+        "looseLines": 0,
+        "softHyphensInText": 0
+      },
+      "ms": 243,
+      "applied": false,
+      "density": 1,
+      "reason": "no-gain",
+      "hyphens": {
+        "kept": 0,
+        "dropped": 0
+      },
+      "toc": null,
+      "running": null
+    },
+    "report-toc": {
+      "title": "Report with a table of contents and chapter headers",
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.9756640316329908,
+        "largestHole": 0.01954571917398912,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 5,
+        "looseLines": 33,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.9756640316329908,
+        "largestHole": 0.01954571917398912,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 5,
+        "looseLines": 40,
+        "softHyphensInText": 0
+      },
+      "ms": 578,
+      "applied": false,
+      "density": 1,
+      "reason": "no-gain",
+      "hyphens": {
+        "kept": 0,
+        "dropped": 0
+      },
+      "toc": 7,
+      "running": true
+    }
+  },
+  "softHyphensWithoutCleanup": 0,
+  "invoiceSweep": [
+    {
+      "n": 10,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.6367271216815404,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 19,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.6367271216815404,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 19,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 11,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.6634111812907673,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 20,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.6634111812907673,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 20,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 12,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.6910835394040395,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 21,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.6910835394040395,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 21,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 13,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.7177675990132663,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 22,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.7177675990132663,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 22,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 14,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.7444516586224931,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 23,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.7444516586224931,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 23,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 15,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.7721240167357651,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 24,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.7721240167357651,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 24,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 16,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.798808076344992,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 25,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.798808076344992,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 25,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 17,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.8254921359542187,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 26,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.8254921359542187,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 26,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 18,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.853164494067491,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 27,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.853164494067491,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 27,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 19,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.8798485536767175,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 28,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.8798485536767175,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 28,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 20,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.9065326132859444,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 29,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.9065326132859444,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 29,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 21,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.9342049713992165,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 30,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.9342049713992165,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 30,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 22,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.9608890310084434,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 31,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.9608890310084434,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 31,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 23,
+      "before": {
+        "pages": 1,
+        "lastPageFill": 0.98757309061767,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 32,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.98757309061767,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 32,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 24,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.022005452165279743,
+        "largestHole": 0.056242135280446234,
+        "loneLines": 0,
+        "strandedHeadings": 1,
+        "hyphenatedLines": 0,
+        "looseLines": 33,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 1,
+        "lastPageFill": 0.996467777154079,
+        "largestHole": 0,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 33,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 25,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.022005452165279743,
+        "largestHole": 0.029558075671219406,
+        "loneLines": 0,
+        "strandedHeadings": 1,
+        "hyphenatedLines": 0,
+        "looseLines": 34,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.17819817067965302,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 35,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 26,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.13664807863455028,
+        "largestHole": 0.09715769334792725,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 35,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.15151411107042634,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 36,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 27,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.13664807863455028,
+        "largestHole": 0.07047363373870057,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 36,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.1248300514611995,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 37,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 28,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.13664807863455028,
+        "largestHole": 0.04378957412947374,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 37,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.09715769334792725,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 38,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 29,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.13664807863455028,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 38,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.07047363373870057,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 39,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 30,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.21274706344604877,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 40,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.21274706344604877,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 40,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 31,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 41,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2404194215593209,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 41,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 32,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.2671034811685477,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 42,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2671034811685477,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 42,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 33,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.2937875407777744,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 43,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.2937875407777744,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 43,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 34,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.32145989889104665,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 44,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.32145989889104665,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 44,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 35,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.34814395850027335,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 45,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.34814395850027335,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 45,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 36,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.3748280181095,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 46,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.3748280181095,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 46,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 37,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.4025003762227724,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 47,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.4025003762227724,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 47,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 38,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.4291844358319991,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 48,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.4291844358319991,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 48,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 39,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.45685679394527123,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 49,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.45685679394527123,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 49,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 40,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.48354085355449816,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 50,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.48354085355449816,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 50,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 41,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.5102249131637249,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 51,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.5102249131637249,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 51,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 42,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.5378972712769969,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 52,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.5378972712769969,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 52,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 43,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.5645813308862236,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 53,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.5645813308862236,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 53,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 44,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.5912653904954506,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 54,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.5912653904954506,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 54,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 45,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.6189377486087227,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 55,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.6189377486087227,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 55,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 46,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.6456218082179493,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 56,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.6456218082179493,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 56,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 47,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.672305867827176,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 57,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.672305867827176,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 57,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 48,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.6999782259404485,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 58,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.6999782259404485,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 58,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 49,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.7266622855496752,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 59,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.7266622855496752,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 59,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 50,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.7533463451589019,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 60,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.7533463451589019,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 60,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 51,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.7810187032721739,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 61,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.7810187032721739,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 61,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 52,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.8077027628814009,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 62,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.8077027628814009,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 62,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 53,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.835375120994673,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 63,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.835375120994673,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 63,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 54,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.8620591806038997,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 64,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.8620591806038997,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 64,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 55,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.8887432402131267,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 65,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.8887432402131267,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 65,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 56,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.9164155983263987,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 66,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.9164155983263987,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 66,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 57,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.9430996579356254,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 67,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.9430996579356254,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 67,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 58,
+      "before": {
+        "pages": 2,
+        "lastPageFill": 0.9697837175448522,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 68,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.9697837175448522,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 68,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 59,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.02200545216528004,
+        "largestHole": 0.07403150835326412,
+        "loneLines": 0,
+        "strandedHeadings": 1,
+        "hyphenatedLines": 0,
+        "looseLines": 69,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 2,
+        "lastPageFill": 0.9865847921136246,
+        "largestHole": 0.02501190255261059,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 69,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 60,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.02200545216528004,
+        "largestHole": 0.047347448744037145,
+        "loneLines": 0,
+        "strandedHeadings": 1,
+        "hyphenatedLines": 0,
+        "looseLines": 70,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.11494706642074529,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 71,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 61,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.02200545216528004,
+        "largestHole": 0.020663389134810462,
+        "loneLines": 0,
+        "strandedHeadings": 1,
+        "hyphenatedLines": 0,
+        "looseLines": 71,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.09715769334792725,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 72,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 62,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.13664807863455042,
+        "largestHole": 0.08826300681151832,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 72,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.08826300681151832,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 73,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 63,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.13664807863455042,
+        "largestHole": 0.06157894720229163,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 73,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.07047363373870057,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 74,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 64,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.13664807863455042,
+        "largestHole": 0.03390658908901953,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 74,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.06157894720229163,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 75,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 65,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.13664807863455042,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 75,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.04378957412947374,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 76,
+        "softHyphensInText": 0
+      },
+      "applied": true
+    },
+    {
+      "n": 66,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.21274706344604907,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 77,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.21274706344604907,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 77,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 67,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 78,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.24041942155932117,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 78,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 68,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.2671034811685479,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 79,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.2671034811685479,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 79,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 69,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.29378754077777486,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 80,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.29378754077777486,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 80,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 70,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.321459898891047,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 81,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.321459898891047,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 81,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 71,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.34814395850027363,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 82,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.34814395850027363,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 82,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 72,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.37482801810950034,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 83,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.37482801810950034,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 83,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 73,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.40250037622277274,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 84,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.40250037622277274,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 84,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 74,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.4291844358319994,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 85,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.4291844358319994,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 85,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 75,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.4568567939452715,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 86,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.4568567939452715,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 86,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 76,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.48354085355449816,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 87,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.48354085355449816,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 87,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 77,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.5102249131637252,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 88,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.5102249131637252,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 88,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 78,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.5378972712769973,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 89,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.5378972712769973,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 89,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 79,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.564581330886224,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 90,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.564581330886224,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 90,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 80,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.5912653904954509,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 91,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.5912653904954509,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 91,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 81,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.618937748608723,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 92,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.618937748608723,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 92,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 82,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.6456218082179497,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 93,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.6456218082179497,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 93,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 83,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.6723058678271764,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 94,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.6723058678271764,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 94,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 84,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.6999782259404488,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 95,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.6999782259404488,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 95,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 85,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.7266622855496752,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 96,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.7266622855496752,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 96,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 86,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.7533463451589024,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 97,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.7533463451589024,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 97,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 87,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.7810187032721743,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 98,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.7810187032721743,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 98,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 88,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.8077027628814009,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 99,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.8077027628814009,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 99,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 89,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.8353751209946733,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 100,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.8353751209946733,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 100,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    },
+    {
+      "n": 90,
+      "before": {
+        "pages": 3,
+        "lastPageFill": 0.8620591806039,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 101,
+        "softHyphensInText": 0
+      },
+      "after": {
+        "pages": 3,
+        "lastPageFill": 0.8620591806039,
+        "largestHole": 0.016117216016201644,
+        "loneLines": 0,
+        "strandedHeadings": 0,
+        "hyphenatedLines": 0,
+        "looseLines": 101,
+        "softHyphensInText": 0
+      },
+      "applied": false
+    }
+  ]
+}

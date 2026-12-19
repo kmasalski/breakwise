@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="breakwise">
+  <!-- Two pages of one document; the dashed line is the chosen page break, the mark beside it the plan. -->
+  <rect x="9" y="4" width="34" height="25" rx="2.5" fill="#ffffff" stroke="#17202a" stroke-width="2.5"/>
+  <rect x="9" y="35" width="34" height="25" rx="2.5" fill="#ffffff" stroke="#17202a" stroke-width="2.5"/>
+  <path d="M15 11h22M15 16h22M15 21h14M15 42h22M15 47h18M15 52h22" stroke="#17202a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M4 32h40" stroke="#c0186a" stroke-width="2.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <path d="M48 26l8 6-8 6" fill="none" stroke="#c0186a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
